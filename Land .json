@@ -1,0 +1,8 @@
+[
+  {
+    "username": "user1",
+    "password": "pass1",
+    "expirydate": "31-12-2025",
+    "Allowoffline": true
+  }
+]
